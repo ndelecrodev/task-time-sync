@@ -20,7 +20,7 @@ jobs:
       # main. Each develop -> main promotion is one release, with the version
       # resolved from the PR labels (see release-drafter.yml).
       - name: Draft and publish the release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           publish: true
         env:
